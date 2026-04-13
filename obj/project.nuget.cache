@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "g6hhIW4WFwU=",
+  "success": true,
+  "projectFilePath": "D:\\NET\\SERVICIO WEB I\\sistemadeinventarioradiotetra2026\\sistemadeinventarioradiotetra2026\\sistemadeinventarioradiotetra2026.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\angel\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.11\\microsoft.aspnetcore.openapi.9.0.11.nupkg.sha512",
+    "C:\\Users\\angel\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
